@@ -8,8 +8,8 @@ This repository contains hand-written schematics and other documents/information
 
 ### CD4046 PLL
 
-![CD4046 PLL Page 1](/IMG/CD4046_PLL_1.jpg)
-![CD4046 PLL Page 2](/IMG/CD4046_PLL_2.jpg)
+![CD4046 PLL Page 1](/img/CD4046_PLL_1.jpg)
+![CD4046 PLL Page 2](/img/CD4046_PLL_2.jpg)
 
 ### Gate Driver
 
