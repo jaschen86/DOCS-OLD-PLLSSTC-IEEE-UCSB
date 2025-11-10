@@ -19,3 +19,10 @@ This repository contains hand-written schematics and other documents/information
 ### Full-Bridge Power Stage
 
 ![Full-Bridge Power Stage](/img/Power_Stage.jpg)
+
+## Resonant Frequency Testing
+
+A test setup using a IRF540N MOSFET is used to test the resonant frequency of this tesla coil. The test setup and result is shown below. The estimated resonant frequency is around `400-450kHz`.
+
+![Test Setup](/img/Test_Setup.jpg)
+![Test Result](/img/Test_Result.jpg)
